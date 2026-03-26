@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+
+# Entornos
+venv/
+.venv/
+.env
+
+# Archivos pesados / outputs
+*.csv
+*.xlsx
+*.xls
+*.pkl
+*.json
+
+# Documentos
+*.docx
+*.pdf
+*.html
+
+# Imágenes (CLAVE en tu caso)
+*.png
+*.jpg
+*.jpeg
+
+# Carpetas de outputs (TU PROYECTO)
+data/
+outputs/
+PNG*/
+multi_scraping/outputs/
+multi_scraping/state/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
